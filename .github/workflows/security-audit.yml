@@ -135,7 +135,7 @@ jobs:
 
       - name: Setup Node
         if: steps.stack.outputs.has_npm == 'true'
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1  # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce  # v7.2.0
         with:
           node-version: '22'
 
@@ -277,7 +277,7 @@ jobs:
 
       - name: Claude security review
         id: claude
-        uses: anthropics/claude-code-action@f3b070c88125d33dbae5653df5f143101d4ea9dc  # v1
+        uses: anthropics/claude-code-action@d305b0f28abc435c6c13fb5a49abec683fbfc74f  # v1
         env:
           # Deterministic backstop for the single-session rule in the prompt.
           CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS: '1'
